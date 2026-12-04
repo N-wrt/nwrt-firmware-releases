@@ -15,6 +15,12 @@
 
 默认 LAN 地址为 `192.168.50.1`。兑换激活码时选择 `LINK-NN6000`。[激活码兑换](https://license.nwrt.bid/account/)
 
+## 京东云 AX6600 雅典娜
+
+雅典娜的板型为 `jdcloud,athena`。已运行 Nwrt 的设备可在线升级，手动升级请选择 `sysupgrade.bin`。首次安装请按雅典娜的首刷流程使用 `factory.bin`。[雅典娜固件下载](https://github.com/N-wrt/nwrt-firmware-releases/releases?q=AX6600)
+
+兑换激活码时选择 **JDCloud AX6600 雅典娜**（`JDC-AX6600`）。[激活码兑换](https://license.nwrt.bid/account/?product_family=JDC-AX6600)
+
 ## 京东云 AX1800 Pro
 
 从 `2026.11.28.2` 起，每版提供两种镜像。首次安装 Nwrt 时，按适用于 AX1800 Pro 的首刷流程使用 `factory.bin`。已运行 Nwrt 的设备可在线升级，手动升级时选择 `sysupgrade.bin`。[AX1800 Pro 发布列表](https://github.com/N-wrt/nwrt-firmware-releases/releases?q=%22AX1800+Pro%22)
