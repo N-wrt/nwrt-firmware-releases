@@ -2,6 +2,8 @@
 
 正式固件和配套网页资源包按机型发布。请在发布说明中核对路由器型号，再下载对应版本。[查看所有版本](https://github.com/N-wrt/nwrt-firmware-releases/releases)
 
+兑换激活码时填写路由器「固件授权激活」页显示的设备标识。首次在线激活成功后，授权后台会自动识别并显示具体机型。[激活码兑换](https://license.nwrt.bid/account/)
+
 ## Link NN6000
 
 按机身标注的硬件版本选择固件。两个版本各自提供恢复镜像、首次安装镜像和升级镜像。
@@ -13,13 +15,11 @@
 
 原厂引导可通过串口和 TFTP 启动同版的 `initramfs-fit-uImage.itb`，再进入 LuCI 上传 `sysupgrade.bin`。`factory.bin` 适用于支持该格式且内核区为 6 MiB 的 eMMC 引导。已运行 Nwrt 的设备可在线升级，也可在 LuCI 中上传同版 `sysupgrade.bin`。
 
-默认 LAN 地址为 `192.168.50.1`。兑换激活码时选择 `LINK-NN6000`。[激活码兑换](https://license.nwrt.bid/account/)
+默认 LAN 地址为 `192.168.50.1`。
 
 ## 京东云 AX6600 雅典娜
 
 雅典娜的板型为 `jdcloud,athena`。已运行 Nwrt 的设备可在线升级，手动升级请选择 `sysupgrade.bin`。首次安装请按雅典娜的首刷流程使用 `factory.bin`。[雅典娜固件下载](https://github.com/N-wrt/nwrt-firmware-releases/releases?q=AX6600)
-
-兑换激活码时选择 **JDCloud AX6600 雅典娜**（`JDC-AX6600`）。[激活码兑换](https://license.nwrt.bid/account/?product_family=JDC-AX6600)
 
 ## 京东云 AX1800 Pro
 
