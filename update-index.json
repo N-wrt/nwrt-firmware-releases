@@ -4,6 +4,16 @@
   "devices": {
     "jdcloud,ax1800-pro": [
       {
+        "version": "2026.12.11.6",
+        "revision": "gfeeaa2b98425",
+        "tag": "v2026.12.11.6",
+        "file": "Nwrt-2026-12-11-ipq60xx-generic-jdc_ax1800pro-squashfs-sysupgrade.bin",
+        "size": 66018296,
+        "sha256": "ecde01a72031fd43aa0e611e59dd47d2124a5711af58acec2f40dc685209d8b4",
+        "release_digest": "81179fa0ee48c9c244527e2a0f8b43be5ee1d1435fa4d61f5907f2c487bee919",
+        "factory_sha256": "0c083375fbdb657c1fe73e4498096bdb7fbc3c8d06343eee828ac573c818ffd8"
+      },
+      {
         "version": "2026.12.11.1",
         "revision": "gf26cde60880b",
         "tag": "v2026.12.11.1",
