@@ -234,6 +234,16 @@
     ],
     "jdcloud,athena": [
       {
+        "version": "2026.12.11.13",
+        "revision": "g15da0a628eb1",
+        "tag": "v2026.12.11.13",
+        "file": "Nwrt-2026-12-11-ipq60xx-generic-jdc_ax6600-squashfs-sysupgrade.bin",
+        "size": 66079725,
+        "sha256": "7a180c9c1833c0729d5a06ce3b2b2bbdd94a83620925922b4a5d1c5c630d78be",
+        "release_digest": "23a8caa233707c3ab61ad4617e48d0b27403168c233cb957cc416094ccf661ac",
+        "factory_sha256": "16b26e3de786fd06f3c0db4e0c2e8b2548f5000022c20e85b83994f1e49c5819"
+      },
+      {
         "version": "2026.12.11.9",
         "revision": "g092a08715883",
         "tag": "v2026.12.11.9",
