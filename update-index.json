@@ -202,6 +202,16 @@
     ],
     "link,nn6000-v2": [
       {
+        "version": "2026.12.11.16",
+        "revision": "g15da0a628eb1",
+        "tag": "v2026.12.11.16",
+        "file": "Nwrt-2026-12-11-ipq60xx-generic-link_nn6000-v2-squashfs-sysupgrade.bin",
+        "size": 66079730,
+        "sha256": "70c61846e2799e39c02c52a688fd47519f88b8f2f9c435ac6a240a713ca0173a",
+        "release_digest": "864aa9d30886db2478a8828e867b07ecaf1a6d523bd10f41c03ce5ef8e2df180",
+        "factory_sha256": "efcaef3605184634d0ec7f58014a61e43248259a2576ef61e4e22bdae3f8ab65"
+      },
+      {
         "version": "2026.12.11.12",
         "revision": "g092a08715883",
         "tag": "v2026.12.11.12",
