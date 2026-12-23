@@ -444,6 +444,16 @@
     ],
     "jdcloud,athena": [
       {
+        "version": "2026.12.23.1",
+        "revision": "ga665e3ff42f2",
+        "tag": "v2026.12.23.1",
+        "file": "Nwrt-2026-12-23-ipq60xx-generic-jdc_ax6600-squashfs-sysupgrade.bin",
+        "size": 66345981,
+        "sha256": "45f24fb48e9240723ecd2d3f99266431eff1784601a7dd64514710b5ea5eb04d",
+        "release_digest": "04d7501c338eb2128652d7b76f245eeb3a1e9e59281a944f3f6d2adb6080f3ab",
+        "factory_sha256": "bfa03d9d5beb53a9d314291424077430f44bcce082f027e2700e5362b18b2aad"
+      },
+      {
         "version": "2026.12.17.1",
         "revision": "g5ffd346d741f",
         "tag": "v2026.12.17.1",
@@ -560,6 +570,11 @@
       "tag": "v2026.11.27.1",
       "file": "asuswrt-www_0.1-186.tar.gz",
       "size": 11535829
+    },
+    "8179332ac68bce083b9efea22a5a4319fcdbcdad803985b0aa284946e0bc725b": {
+      "tag": "v2026.12.23.1",
+      "file": "asuswrt-www_0.1-229.tar.gz",
+      "size": 14817939
     }
   }
 }
